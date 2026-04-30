@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "components/*",
+    "pubsub_channel",
+]
+resolver = "2"
